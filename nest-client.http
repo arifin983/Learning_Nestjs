@@ -1,0 +1,148 @@
+GET http://localhost:3000
+
+### 
+GET http://localhost:3000/songs/?page=1&&limit=5
+
+###
+GET http://localhost:3000/songs/3
+
+###
+PUT http://localhost:3000/songs/2
+Content-Type: application/json
+
+{ 
+    "title":"asaqi angar ki beriai2 ",
+    "artists":[1,3],
+    "releasedDate":"2022-09-29",
+    "duration":"02:34",
+    "lyrics":" dnadadn sdnc sncs ifncsc afncs"
+}
+
+###
+DELETE  http://localhost:3000/songs/3
+
+###
+POST http://localhost:3000/songs
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImFiY2QueHl6QGdtYWlsLmNvbSIsInVzZXJJZCI6MywiYXJ0aXN0SWQiOjIsImlhdCI6MTc1NDcyNDQ3NiwiZXhwIjoxNzU0ODEwODc2fQ.PR9-JjllSEZyf0HClHp_2XmSsDrFx5s15YGyPxo1j0Q
+
+{ 
+     "title":"HELLO HOW ARE YOU",
+    "artists":[1,2],
+    "releasedDate":"2022-09-29",
+    "duration":"02:34",
+    "lyrics":" seruf jregfse sregjrst; ewoirgfnse seoirgnvso; "
+}
+
+
+
+### Create new PlayList
+
+POST http://localhost:3000/playlists
+Content-Type: application/json
+
+{
+    "name": "Feel Good Now222",
+    "songs": [
+        6
+    ],
+    "user": 2
+}
+
+
+### Signup User
+
+POST http://localhost:3000/auth/signup
+Content-Type: application/json
+
+{
+    "firstName": "arif",
+    "lastName": "uddin",
+    "email": "arifudd3we.danin@gmail.com",
+    "password": "arif123"
+}
+#### "apiKey": "a4b9130c-1cd6-4eb7-91d7-9a471b9a7590" for arif uddin
+
+
+### Login User
+
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+    "email": "abcd.xyz@gmail.com",
+    "password": "abcd"
+}
+
+
+
+
+
+
+## Access TOKEN :eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6Im1hcnRpbi5nYXJpeEBnbWFpbC5jb20iLCJ1c2VySWQiOjIsImFydGlzdElkIjoxLCJpYXQiOjE3NTQ3MjM2MDMsImV4cCI6MTc1NDgxMDAwM30.MsySR1ubwBtHX4IqsMPnnqFv43Im7X94kiDchOMwlKA
+
+### Profile
+
+GET http://localhost:3000/profile
+Authorization: Bearer  eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImFiY2QueHl6QGdtYWlsLmNvbSIsInVzZXJJZCI6MywiYXJ0aXN0SWQiOjIsImlhdCI6MTc1NDcyNDQ3NiwiZXhwIjoxNzU0ODEwODc2fQ.PR9-JjllSEZyf0HClHp_2XmSsDrFx5s15YGyPxo1j0Q
+
+
+
+
+
+
+### Enable 2FA
+GET http://localhost:3000/auth/enable-2fa
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImFiY2QueHl6QGdtYWlsLmNvbSIsInVzZXJJZCI6MywiYXJ0aXN0SWQiOjIsImlhdCI6MTc1NDc4MTg3NSwiZXhwIjoxNzU0ODY4Mjc1fQ.Xjr85lOF8Xu7uV2KWFXJj0tqlBorpe-47gnqwvWTRPQ
+
+### Validate 2FA Token
+POST http://localhost:3000/auth/validate-2fa
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImFiY2QueHl6QGdtYWlsLmNvbSIsInVzZXJJZCI6MywiYXJ0aXN0SWQiOjIsImlhdCI6MTc1NDc4MTg3NSwiZXhwIjoxNzU0ODY4Mjc1fQ.Xjr85lOF8Xu7uV2KWFXJj0tqlBorpe-47gnqwvWTRPQ
+Content-Type: application/json
+
+{
+    "token": "643853"
+}
+
+
+
+
+### Disable 2FA
+GET http://localhost:3000/auth/disable-2fa
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImFiY2QueHl6QGdtYWlsLmNvbSIsInVzZXJJZCI6MywiYXJ0aXN0SWQiOjIsImlhdCI6MTc1NDc4MTg3NSwiZXhwIjoxNzU0ODY4Mjc1fQ.Xjr85lOF8Xu7uV2KWFXJj0tqlBorpe-47gnqwvWTRPQ
+
+
+
+
+
+### Access Profile
+GET http://localhost:3000/auth/profile
+Authorization: Bearer a4b9130c-1cd6-4eb7-91d7-9a471b9a7590
+
+
+
+### Test Env
+
+GET http://localhost:3000/auth/test
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
